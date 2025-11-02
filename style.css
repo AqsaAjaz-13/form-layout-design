@@ -1,0 +1,144 @@
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background-image: url(images/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 60px;
+  opacity: 0.7;
+  overflow: hidden;
+}
+
+.form-container {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  border:13px solid rgb(14, 1, 1);
+}
+
+.form-container:hover {
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+  font-weight: bold;
+  font-style: italic;
+
+}
+
+h2 {
+  font-weight: 500;
+  color: #202124;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  font-weight: bold;
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group:hover {
+  color: #5f6368;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #202124;
+  margin-bottom: 6px;
+}
+
+label:hover {
+  width: 40px;
+}
+
+#name{
+  background-image: url(images/user.png);
+  background-repeat: no-repeat;
+  padding-left: 27px;
+}
+
+#gender{
+  background-image: url(images/female.png);
+  background-repeat: no-repeat;
+  padding-left: 27px;
+}
+
+#contact{
+  background-image: url(images/phone.png);
+  background-repeat: no-repeat;
+  padding-left: 27px;
+}
+
+#feedback{
+  background-image: url(images/review.png);
+  background-repeat: no-repeat;
+  padding-left: 27px;
+}
+  
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #010816;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 3px rgba(26, 115, 232, 0.3);
+}
+
+.box{
+  background-color:gray;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  width: 42%;
+  text-align: center;
+  
+}
+
+.box:hover {
+  background-color: #010711;
+  cursor: all-scroll;
+  border-radius: 10px;
+  color:#202124;
+  font-size: x-large;
+  text-decoration: none;
+  
+}
+
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: #5f6368;
+  margin-top: 15px;
+}
+
+.footer:hover {
+  text-decoration: underline;
+  cursor: alias;
+}
